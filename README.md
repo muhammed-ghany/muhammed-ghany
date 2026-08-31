@@ -1,16 +1,45 @@
-## Hi there 👋
+## Hi I'm Muhammed 👋
+IT Student at Richfield Institution OF Technology
+Interested in Networking and Cybersecurity
+Learning Cloud Computing
+Building practical IT projects
 
-<!--
-**muhammed-ghany/muhammed-ghany** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Education
 
-Here are some ideas to get you started:
+**Bachelors Degree in Information Technology**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Higher certificate inn Information Technology**
+
+## Degree Modules
+
+### Completed
+-Web Technology 511
+-Programming 511
+-Mathematics 511
+-Information Systems 511
+
+### Currently Studying
+-Web Technology 512
+-Mathematics 512
+-Programming 512
+-Information Systems 512
+-Data Science 511
+
+## Skills I'm Building
+-Programming
+-Web Technology
+-Cybersecurity
+-Data Science
+-Information Systems
+-Linux
+-Python
+-Cloud Computing
+-Git and GitHub
+## Industry Learning
+Currently building industry knowledge through industry certifications, badges and practical projects in areas such as:
+-Cisco
+-AWS
+-Microsoft
+-Cybersecurity
+## Goals
+I am working towards building strong practical IT skills, earning industry-recognized certifications, and developing real-world projects throughout my studies.
